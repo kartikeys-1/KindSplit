@@ -1,6 +1,6 @@
 # KindSplit
 
-A browser-only, simulated giving tool for PetFinder.my – AI Fur Good. Open index.html with app.js and model.js alongside it. No server, keys, installation, network requests or external datasets are required. All illustrations are inline SVG.
+A browser-only, simulated giving tool for PetFinder.my – AI Fur Good. Open index.html with app.js, model.js, explore.js, explore.css and rescues.png alongside it. No server, keys, installation, network requests or external datasets are required. The three example pets have AI-generated photos. Custom cases use inline SVG. Browse profiles, preview itemized spending, then open My dashboard for simulated receipts. Funding is assigned in listed order. All prices and animals are fictional.
 
 ## Reproduce
 
